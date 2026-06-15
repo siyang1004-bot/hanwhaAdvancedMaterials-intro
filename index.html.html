@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>한화첨단소재</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Malgun Gothic',sans-serif;background:#faf9f6;color:#3a3a3a;line-height:2.1}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 48px;border-bottom:1px solid rgba(0,0,0,.04);position:sticky;top:0;background:rgba(250,249,246,.95);backdrop-filter:blur(12px);z-index:100}
+.top-name{font-size:14px;font-weight:700;color:#1a1a1a;letter-spacing:3px}
+.top-sub{font-size:11px;color:#bbb;letter-spacing:2px}
+.wrap{max-width:780px;margin:0 auto;padding:0 36px}
+.sec{padding:72px 0 56px;position:relative}
+.sec-num{position:absolute;top:48px;right:-12px;font-size:140px;font-weight:900;color:rgba(232,93,4,.035);line-height:1;pointer-events:none;letter-spacing:-5px}
+.sec-over{font-size:11px;font-weight:600;color:#e85d04;letter-spacing:5px;margin-bottom:12px;text-transform:uppercase}
+.sec h2{font-size:28px;font-weight:800;color:#1a1a1a;margin-bottom:10px;line-height:1.5}
+.sec-sub{font-size:16px;color:#999;margin-bottom:32px}
+.sec-lead{font-size:16px;color:#888;line-height:2.1;margin-bottom:36px}
+.sec p.body{font-size:16px;color:#666;line-height:2.1;margin-bottom:24px}
+.dl{width:100%;max-width:780px;height:1px;background:linear-gradient(90deg,transparent,rgba(0,0,0,.05),transparent);margin:0 auto}
+.ds{height:8px}
+.da{width:40px;height:2px;background:#e85d04;margin:0 auto;opacity:.3}
+.stats{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin:32px 0;padding:28px 0;border-top:1px solid rgba(0,0,0,.04);border-bottom:1px solid rgba(0,0,0,.04)}
+.st{text-align:center;min-width:110px}
+.st-n{font-size:34px;font-weight:900;background:linear-gradient(135deg,#e85d04,#f4954a);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.1}
+.st-l{font-size:12px;color:#aaa;margin-top:6px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.biz{background:#fff;border:1px solid rgba(0,0,0,.04);border-radius:14px;padding:30px 26px;position:relative;transition:all .3s}
+.biz:hover{box-shadow:0 6px 24px rgba(0,0,0,.05);transform:translateY(-2px)}
+.biz::before{content:'';position:absolute;top:0;left:20px;right:20px;height:2px;background:linear-gradient(90deg,#e85d04,rgba(232,93,4,.08));border-radius:0 0 2px 2px}
+.biz-lb{font-size:10px;font-weight:700;color:#e85d04;letter-spacing:3px;margin-bottom:12px}
+.biz h3{font-size:20px;font-weight:800;color:#1a1a1a;margin-bottom:8px}
+.biz p{font-size:14px;color:#777;line-height:1.9}
+.biz-tags{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0 10px}
+.biz-tag{padding:4px 12px;border-radius:12px;font-size:11px;font-weight:600;color:#e85d04;background:rgba(232,93,4,.04);border:1px solid rgba(232,93,4,.07)}
+.biz-apps{font-size:12px;color:#aaa;line-height:1.8;padding-top:10px;border-top:1px solid rgba(0,0,0,.03)}
+.gl{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;padding:20px;background:#fff;border-radius:12px;border:1px solid rgba(0,0,0,.03);margin-top:24px;font-size:14px;color:#999}
+.sc{background:#fff;border:1px solid rgba(0,0,0,.04);border-radius:14px;padding:28px 28px;margin-bottom:14px;position:relative;transition:all .3s}
+.sc:hover{box-shadow:0 6px 24px rgba(0,0,0,.05);transform:translateX(3px)}
+.sc::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:linear-gradient(180deg,#e85d04,rgba(232,93,4,.12));border-radius:2px 0 0 2px}
+.sc-n{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:rgba(232,93,4,.06);color:#e85d04;font-size:12px;font-weight:800;margin-bottom:10px;border:1px solid rgba(232,93,4,.1)}
+.sc h3{font-size:18px;font-weight:800;color:#1a1a1a;margin-bottom:8px;line-height:1.5}
+.sc p{font-size:15px;color:#666;line-height:2}
+.sc ul{list-style:none;padding:0;margin:8px 0 0}
+.sc ul li{font-size:14px;color:#666;line-height:2;padding-left:16px;position:relative}
+.sc ul li::before{content:'';position:absolute;left:0;top:12px;width:5px;height:5px;border-radius:50%;background:rgba(232,93,4,.2);border:1px solid rgba(232,93,4,.15)}
+.df{background:#fff;border:1px solid rgba(0,0,0,.04);border-top:3px solid #e85d04;border-radius:0 0 14px 14px;padding:26px 24px}
+.df h4{font-size:14px;font-weight:700;color:#e85d04;letter-spacing:1px;margin-bottom:10px}
+.df p{font-size:14px;color:#777;line-height:1.9}
+.cta{text-align:center;padding:80px 36px 60px;background:#f8f6f1}
+.cta p{font-size:16px;color:#888;line-height:2.2;max-width:480px;margin:0 auto 36px}
+.cta-btn{display:inline-block;background:linear-gradient(135deg,#e85d04,#f4954a);color:#fff;padding:14px 44px;border-radius:32px;font-size:16px;font-weight:700;text-decoration:none;transition:all .3s}
+.cta-btn:hover{transform:scale(1.04)}
+.cc{max-width:380px;margin:36px auto 0;background:#fff;border:1px solid rgba(0,0,0,.05);border-radius:14px;padding:24px 28px;text-align:center;box-shadow:0 2px 12px rgba(0,0,0,.03)}
+.cc-lb{font-size:10px;font-weight:700;color:#e85d04;letter-spacing:4px;margin-bottom:10px}
+.cc-nm{font-size:17px;color:#1a1a1a;font-weight:700;margin-bottom:3px}
+.cc-org{font-size:13px;color:#999;margin-bottom:12px}
+.cc-em{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:#e85d04;text-decoration:none;padding:8px 20px;border-radius:20px;background:rgba(232,93,4,.04);border:1px solid rgba(232,93,4,.1)}
+.bottom{text-align:center;padding:40px;color:#ccc;font-size:9px;letter-spacing:2px;border-top:1px solid rgba(0,0,0,.03)}
+@media(max-width:768px){.wrap{padding:0 20px}.g2,.g3{grid-template-columns:1fr}.sec h2{font-size:24px}.sec-num{font-size:100px;right:-8px}.top{padding:16px 20px}.stats{gap:20px}.st-n{font-size:28px}}
+@media print{body{background:#fff}.biz,.sc,.df{box-shadow:none;border:1px solid #e0e0e0}.top{position:static}}
+</style>
+</head>
+<body>
+
+<div class="top">
+    <div class="top-name">한화첨단소재</div>
+    <div class="top-sub">HANWHA ADVANCED MATERIALS</div>
+</div>
+
+<!-- 01 -->
+<div class="wrap">
+<div class="sec">
+    <div class="sec-num">01</div>
+    <div class="sec-over">Overview</div>
+    <h2>한화첨단소재</h2>
+    <p class="body">한화첨단소재는 자동차용 경량복합소재와 태양광소재를 개발·생산하는 글로벌 첨단소재 기업입니다. 단순한 소재 공급을 넘어, <strong style="color:#1a1a1a">소재 연구 → 설계 → 부품 성형 → 양산까지 전 과정을 책임지는 One-Stop Solution</strong>을 제공하고 있으며, 글로벌 주요 완성차 OEM과 직접 거래하고 있습니다.</p>
+    <div class="stats">
+        <div class="st"><div class="st-n">No.1</div><div class="st-l">GMT/LWRT 세계 시장점유율</div></div>
+        <div class="st"><div class="st-n">5개국</div><div class="st-l">글로벌 생산거점</div></div>
+        <div class="st"><div class="st-n">60+</div><div class="st-l">글로벌 OEM 고객사</div></div>
+        <div class="st"><div class="st-n">30년+</div><div class="st-l">기술 노하우</div></div>
+    </div>
+</div>
+</div>
+<div class="dl"></div><div class="ds"></div><div class="da"></div>
+
+<!-- 02 -->
+<div class="wrap">
+<div class="sec">
+    <div class="sec-num">02</div>
+    <div class="sec-over">What are Composites</div>
+    <h2>복합소재, 왜 주목받는가</h2>
+    <div class="sec-sub">가볍고, 강하고, 기능까지 담는 소재</div>
+    <p class="body">복합소재(Composite)란 두 가지 이상의 소재를 결합하여, 단일 소재로는 구현할 수 없는 성능을 만들어내는 소재입니다. 유리섬유 등의 강화재와 수지(Resin)를 결합하여 <strong style="color:#1a1a1a">철보다 가볍고, 플라스틱보다 강하며</strong>, 필요에 따라 절연·난연·차폐 등의 <strong style="color:#1a1a1a">기능성까지 부여</strong>할 수 있습니다.</p>
+    <div class="g3">
+        <div class="sc" style="text-align:center;padding:20px">
+            <div style="font-size:12px;color:#e85d04;font-weight:700;margin-bottom:6px">vs 철강(Steel)</div>
+            <p style="font-size:13px">무게 30~50% 절감<br>부식 없음<br>도장 공정 생략 가능</p>
+        </div>
+        <div class="sc" style="text-align:center;padding:20px">
+            <div style="font-size:12px;color:#e85d04;font-weight:700;margin-bottom:6px">vs 알루미늄</div>
+            <p style="font-size:13px">설계 자유도 높음<br>복잡한 형상 일체 성형<br>절연성 우수</p>
+        </div>
+        <div class="sc" style="text-align:center;padding:20px">
+            <div style="font-size:12px;color:#e85d04;font-weight:700;margin-bottom:6px">vs 일반 플라스틱</div>
+            <p style="font-size:13px">높은 강성·내충격성<br>구조 부품 적용 가능<br>기능성 부여 가능</p>
+        </div>
+    </div>
+    <p class="body" style="margin-top:28px">한화첨단소재는 이러한 복합소재를 자동차 부품에 최적화하여 개발·생산하고 있습니다.</p>
+    <div class="g2" style="margin-top:16px">
+        <div class="biz" style="padding:20px 22px">
+            <div class="biz-lb">STRONGLITE (GMT)</div>
+            <p>유리섬유 강화 열가소성 복합소재<br>높은 강성과 내충격성<br><span style="color:#aaa">시트 프레임 · 언더커버 등 구조 부품</span></p>
+        </div>
+        <div class="biz" style="padding:20px 22px">
+            <div class="biz-lb">SUPERLITE (LWRT)</div>
+            <p>저중량 유리섬유 강화 복합소재<br>경량화에 최적화<br><span style="color:#aaa">헤드라이너 · 트렁크 트림</span></p>
+        </div>
+        <div class="biz" style="padding:20px 22px">
+            <div class="biz-lb">SMC</div>
+            <p>유리섬유 강화 열경화성 복합소재<br>고강도 · 내열성<br><span style="color:#aaa">BPC(Battery Pack Case) · 트럭베드</span></p>
+        </div>
+        <div class="biz" style="padding:20px 22px">
+            <div class="biz-lb">BUFFLITE (EPP)</div>
+            <p>발포 폴리프로필렌 소재<br>경량 · 완충 · 단열<br><span style="color:#aaa">범퍼 코어 · 시트 쿠션</span></p>
+        </div>
+    </div>
+</div>
+</div>
+<div class="dl"></div><div class="ds"></div><div class="da"></div>
+
+<!-- 03 -->
+<div class="wrap">
+<div class="sec">
+    <div class="sec-num">03</div>
+    <div class="sec-over">Business Areas</div>
+    <h2>사업 영역</h2>
+    <div class="g2">
+        <div class="biz">
+            <div class="biz-lb">LIGHTWEIGHT COMPOSITES</div>
+            <h3>경량복합소재</h3>
+            <p>자동차용 고기능 경량복합소재 및 성형 부품을 생산하고 있습니다. 글로벌 주요 완성차 OEM에 직접 공급하고 있습니다.</p>
+            <div class="biz-tags"><span class="biz-tag">StrongLite (GMT)</span><span class="biz-tag">SuperLite (LWRT)</span><span class="biz-tag">BuffLite (EPP)</span><span class="biz-tag">SMC</span></div>
+            <div class="biz-apps">EV 프렁크 · 배터리 케이스 · 픽업트럭 트럭베드 · 시트 프레임</div>
+        </div>
+        <div class="biz">
+            <div class="biz-lb">SOLAR MATERIALS</div>
+            <h3>태양광소재</h3>
+            <p>태양광 모듈 핵심소재인 Encapsulant와 Backsheet를 생산·공급합니다. 미국 조지아주에 현지 생산 거점을 보유하고 있으며, Non-FEOC 기반의 경쟁력으로 미국 시장 입지를 확대하고 있습니다.</p>
+            <div class="biz-tags"><span class="biz-tag">Encapsulant</span><span class="biz-tag">Backsheet</span></div>
+            <div class="biz-apps">미국 현지 생산 · Non-FEOC 경쟁력 · 큐셀 · First Solar 파트너십</div>
+        </div>
+    </div>
+    <div class="gl">🇰🇷 한국 (세종) &nbsp;&nbsp;·&nbsp;&nbsp; 🇺🇸 미국 (AL·TX·GA) &nbsp;&nbsp;·&nbsp;&nbsp; 🇲🇽 멕시코 &nbsp;&nbsp;·&nbsp;&nbsp; 🇨🇿 체코 &nbsp;&nbsp;·&nbsp;&nbsp; 🇨🇳 중국</div>
+</div>
+</div>
+<div class="dl"></div><div class="ds"></div><div class="da"></div>
+
+<!-- 04 -->
+<div class="wrap">
+<div class="sec">
+    <div class="sec-num">04</div>
+    <div class="sec-over">Market Context</div>
+    <h2>사업 환경 — 왜 지금인가</h2>
+    <p class="sec-lead">자동차와 에너지 산업이 동시에 구조적 전환기에 진입하면서,<br>한화첨단소재에 핵심적인 사업 기회가 열리고 있습니다.</p>
+    <div class="sc">
+        <div class="sc-n">1</div>
+        <h3>자동차 산업의 구조적 전환</h3>
+        <ul>
+            <li>글로벌 자동차 시장은 향후 2~3년간 1% 내외의 저성장 국면 지속 전망</li>
+            <li>전동화 캐즘 장기화 — 하이브리드(HEV/PHEV) 중심 포트폴리오 재편</li>
+            <li>미국 관세 장벽 고착화 → 현지 생산·소싱 비중 확대</li>
+            <li>원자재 가격 상승, 중국 저가차량 공세 등으로 OEM의 원가절감 압박 확대</li>
+        </ul>
+    </div>
+    <div class="sc">
+        <div class="sc-n">2</div>
+        <h3>에너지 저장(ESS) 시장의 부상</h3>
+        <ul>
+            <li>AI 데이터센터 전력 수요 증가 → 북미 ESS 시장 고성장 전망</li>
+            <li>IRA/FEOC 규제로 중국산 배터리 배제 → 국내 배터리 3사 중심 시장 재편</li>
+            <li>Non-China 공급망의 전략적 가치 급상승</li>
+        </ul>
+    </div>
+    <div class="sc">
+        <div class="sc-n">3</div>
+        <h3>복합소재의 전략적 가치 상승</h3>
+        <ul>
+            <li>경량화 + 열폭주 대응 + 절연 + 구조강도 등 복합 기능 동시 요구 확대</li>
+            <li>금속 → 복합소재 전환 니즈 증가 (특히 BPC(Battery Pack Case), ESS 부품)</li>
+            <li>복합소재는 소재 자체에 절연성·난연성 부여 가능 → 부품 구조 단순화, 전기적 안정성 우위</li>
+        </ul>
+    </div>
+</div>
+</div>
+<div class="dl"></div><div class="ds"></div><div class="da"></div>
+
+<!-- 05 -->
+<div class="wrap">
+<div class="sec">
+    <div class="sec-num">05</div>
+    <div class="sec-over">Strategic Direction</div>
+    <h2>전략 방향</h2>
+    <div class="sec-sub">고부가 구조부품 기업으로의 전환</div>
+    <div class="sc">
+        <div class="sc-n">1</div>
+        <h3>사업 포트폴리오 고도화</h3>
+        <p>기존 경량소재의 강점을 기반으로, BPC(Battery Pack Case), ESS 구조부품, 픽업트럭 트럭베드 등 고부가가치 구조부품 사업을 확대하고 있습니다. 단순 소재 공급에서 글로벌 OEM의 기술 파트너로 포지셔닝을 전환하고 있습니다.</p>
+    </div>
+    <div class="sc">
+        <div class="sc-n">2</div>
+        <h3>글로벌 시장 공략</h3>
+        <p>북미 현지 생산 거점을 활용한 OEM 직접 대응과 ESS 공급망 현지화를 추진하고 있습니다. 글로벌 완성차 및 배터리사와의 공동 기술 개발을 통해 Spec-in 기반 선행개발에서 양산까지 연결하는 체계를 구축하고 있습니다.</p>
+    </div>
+    <div class="sc">
+        <div class="sc-n">3</div>
+        <h3>R&amp;D 경쟁력 강화</h3>
+        <p>열폭주 지연, 전자파 차폐(EMI), 고내후성 등 핵심 요소기술을 내재화하고, 사업화 중심의 R&amp;D 체계를 구축하고 있습니다. 글로벌 OEM 규격 대응 역량 확보와 핵심 R&amp;D 인재의 전략적 확보를 추진하고 있습니다.</p>
+    </div>
+</div>
+</div>
+<div class="dl"></div><div class="ds"></div><div class="da"></div>
+
+<!-- 06 -->
+<div class="wrap">
+<div class="sec">
+    <div class="sec-num">06</div>
+    <div class="sec-over">Why Hanwha</div>
+    <h2>왜 한화첨단소재인가</h2>
+    <div class="g3" style="margin-top:24px">
+        <div class="df">
+            <h4>기술 경쟁력</h4>
+            <p>소재부터 양산까지 연결하는 통합 역량. 열폭주 대응, 절연, EMI 차폐 등 고기능 기술을 실제 부품으로 구현할 수 있는 설계·성형 역량을 갖추고 있습니다.</p>
+        </div>
+        <div class="df">
+            <h4>시장 포지션</h4>
+            <p>GMT/LWRT 세계 1위의 시장 지위를 기반으로 글로벌 주요 OEM과 직접 거래. 북미·유럽 현지 생산 거점을 통해 고객 근접 대응이 가능합니다.</p>
+        </div>
+        <div class="df">
+            <h4>성장 잠재력</h4>
+            <p>이미 완성된 회사가 아니라, 구조적 전환의 초입에 있는 회사입니다. 고부가 사업 비중을 빠르게 확대하고 있으며, 사업을 만들어가는 단계이기에 합류하시는 분의 역할과 임팩트가 매우 큽니다.</p>
+        </div>
+    </div>
+</div>
+</div>
+
+<!-- CTA -->
+<div class="cta">
+    <p>
+        지금 당장의 채용이 아니더라도,<br>
+        <strong style="color:#666">중장기 관점에서 우수 인재 Pipeline</strong>을 구축하고 있습니다.<br><br>
+        인재 Pool에 등록해 주시면,<br>
+        <strong style="color:#666">적합한 포지션이 있을 경우</strong> 섬세히 검토하여 연락드릴 예정입니다.
+    </p>
+    <a href="https://hwam-recruit.career.greetinghr.com/ko/o/222450" target="_blank" class="cta-btn">인재 Pool 등록</a>
+    <div class="cc">
+        <div class="cc-lb">핵심인력 확보 담당</div>
+        <div class="cc-nm">박시양 프로</div>
+        <div class="cc-org">한화첨단소재 · 인사팀</div>
+        <a href="mailto:seayang@hanwha.com" class="cc-em">seayang@hanwha.com</a>
+    </div>
+</div>
+
+<div class="bottom">Confidential · 한화첨단소재 · 2026</div>
+
+</body>
+</html>
